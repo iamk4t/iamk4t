@@ -18,17 +18,15 @@
 <p align="center"><img src="./assets/ribbon-rule.png" width="600" alt=""></p>
 
 <p align="center">
-  <a href="https://a90.com/88x31"><img src="./assets/buttons/claude.png" width="188" alt="You're absolutely right!"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://a90.com/88x31"><img src="./assets/buttons/smile.png" width="188" alt="Smile! You're training data."></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://a90.com/88x31"><img src="./assets/buttons/slots.png" width="188" alt="One more prompt: ship, ship, bug"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://a90.com/88x31"><img src="./assets/buttons/nametag.png" width="188" alt="Hello, my name is Claude. Sent from Hangzhou."></a>
+  <a href="https://a90.com/88x31"><img src="./assets/buttons/claude.png" width="192" alt="You're absolutely right!"></a>&nbsp;&nbsp;
+  <a href="https://github.com/iamk4t"><img src="./assets/buttons/coffee.png" width="192" alt="Coffee"></a>&nbsp;&nbsp;
+  <a href="https://a90.com/88x31"><img src="./assets/buttons/smile.png" width="192" alt="Smile! You're training data."></a>&nbsp;&nbsp;
+  <a href="https://github.com/iamk4t"><img src="./assets/buttons/angelcat3.png" width="192" alt="Angel cat"></a>
   <br><br>
-  <a href="https://github.com/iamk4t"><img src="./assets/buttons/coffee.png" width="132" alt="Coffee"></a>&nbsp;
-  <a href="https://github.com/iamk4t"><img src="./assets/buttons/cocacola.png" width="132" alt="Coca-Cola"></a>&nbsp;
-  <a href="https://github.com/iamk4t"><img src="./assets/buttons/candybarsnow.png" width="132" alt="Candy"></a>&nbsp;
-  <a href="https://github.com/iamk4t"><img src="./assets/buttons/angelcat3.png" width="132" alt="Angel cat"></a>&nbsp;
-  <a href="https://github.com/iamk4t"><img src="./assets/buttons/dream.png" width="132" alt="Dream"></a>&nbsp;
-  <a href="https://github.com/iamk4t"><img src="./assets/buttons/heart.png" width="132" alt="Heart"></a>
+  <a href="https://github.com/iamk4t"><img src="./assets/buttons/cocacola.png" width="192" alt="Coca-Cola"></a>&nbsp;&nbsp;
+  <a href="https://a90.com/88x31"><img src="./assets/buttons/slots.png" width="192" alt="One more prompt: ship, ship, bug"></a>&nbsp;&nbsp;
+  <a href="https://github.com/iamk4t"><img src="./assets/buttons/heart.png" width="192" alt="Heart"></a>&nbsp;&nbsp;
+  <a href="https://a90.com/88x31"><img src="./assets/buttons/nametag.png" width="192" alt="Hello, my name is Claude. Sent from Hangzhou."></a>
 </p>
 
 <details>
