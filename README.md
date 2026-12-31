@@ -4,6 +4,12 @@
 
 ![iamk4t - Pink-tinted rose print and Chantilly lace cover.](./assets/panel-1-cover.jpg)
 
+![Tilted House of Worth dinner dress and Chantilly lace fan collage.](./assets/panel-3-collage.jpg)
+
+![GitHub stats - Joined 2021, 3 public repos, 0 stars, Latvia.](./assets/stats-card.png)
+
+![House of Worth evening dress framed by French Chantilly lace on pink stationery.](./assets/projects-plate.jpg)
+
 <p align="center"><img src="./assets/ribbon-rule.png" width="600" alt=""></p>
 
 <details>
