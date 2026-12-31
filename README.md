@@ -1,6 +1,6 @@
 <p align="center"><img src="./assets/top-divider.png" width="600" alt=""></p>
 
-![iamk4t - Unified pink stationery profile with rose cover, 4-block cards, House of Worth dresses, Chantilly lace, and pink Latvian flag stats.](./assets/profile-page.jpg)
+![iamk4t - Unified pink stationery profile with rose cover, Chantilly lace trim bands, House of Worth dresses, and Chantilly lace fan.](./assets/profile-page-v2.jpg)
 
 <p align="center"><img src="./assets/bottom-divider.png" width="600" alt=""></p>
 
