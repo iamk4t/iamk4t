@@ -1,6 +1,6 @@
 <p align="center"><img src="./assets/top-divider.png" width="600" alt=""></p>
 
-![iamk4t - Pink stationery profile with rose cover, 12 unique pink AI logos hanging from electrical wires, House of Worth dresses, and Chantilly lace fan.](./assets/profile-page-v5.jpg)
+![iamk4t - Pink stationery profile with rose cover, 12 unique pink AI logos hanging from electrical wires, House of Worth dresses, and Chantilly lace fan.](./assets/profile-page-v6.jpg)
 
 <p align="center"><img src="./assets/bottom-divider.png" width="600" alt=""></p>
 
