@@ -9,7 +9,6 @@
 - **[OpenCode Token Tracker](https://github.com/iamk4t/opencode-token-tracker)** ? Usage and cost tracking for OpenCode.
 - **[LocalMaxxer](https://github.com/iamk4t/LocalMaxxer)** ? Fork with support for external model servers.
 
-![Retro web buttons ? AI written, OpenCode, dark mode, local AI, pink theme, no clean code, since 2021, Latvia.](./assets/web-buttons.png)
 
 ![House of Worth evening dress framed by French Chantilly lace on pink stationery.](./assets/projects-plate.jpg)
 
