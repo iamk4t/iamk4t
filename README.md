@@ -11,6 +11,12 @@
 
 ![Tilted House of Worth dinner dress and Chantilly lace fan collage.](./assets/panel-3-collage.jpg)
 
+![GitHub stats - Joined 2021, 3 public repos, 0 stars, Latvia.](./assets/stats-card.png)
+
+![House of Worth evening dress framed by French Chantilly lace on pink stationery.](./assets/projects-plate.jpg)
+
+<p align="center"><img src="./assets/ribbon-rule.png" width="600" alt=""></p>
+
 <p align="center">
   <a href="https://a90.com/88x31"><img src="./assets/buttons/claude.gif" width="188" alt="You're absolutely right!"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://a90.com/88x31"><img src="./assets/buttons/smile.gif" width="188" alt="Smile! You're training data."></a>&nbsp;&nbsp;&nbsp;
@@ -24,12 +30,6 @@
   <a href="https://github.com/iamk4t"><img src="./assets/buttons/dream.gif" width="132" alt="Dream"></a>&nbsp;
   <a href="https://github.com/iamk4t"><img src="./assets/buttons/heart.gif" width="132" alt="Heart"></a>
 </p>
-
-![GitHub stats - Joined 2021, 3 public repos, 0 stars, Latvia.](./assets/stats-card.png)
-
-![House of Worth evening dress framed by French Chantilly lace on pink stationery.](./assets/projects-plate.jpg)
-
-<p align="center"><img src="./assets/ribbon-rule.png" width="600" alt=""></p>
 
 <details>
 <summary>Image credits</summary>
