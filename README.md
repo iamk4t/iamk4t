@@ -1,6 +1,6 @@
 <p align="center"><img src="./assets/top-divider.png" width="600" alt=""></p>
 
-![iamk4t - Unified pink stationery profile with rose cover, thorny rose vines with pink rosebuds, AI logos in pink sand by the sea, House of Worth dresses, and Chantilly lace fan.](./assets/profile-page-v4.jpg)
+![iamk4t - Pink stationery profile with rose cover, 12 unique pink AI logos hanging from electrical wires, House of Worth dresses, and Chantilly lace fan.](./assets/profile-page-v5.jpg)
 
 <p align="center"><img src="./assets/bottom-divider.png" width="600" alt=""></p>
 
@@ -27,6 +27,7 @@
 - [Chantilly lace border](https://www.metmuseum.org/art/collection/search/227345) and [Chantilly lace fragment](https://www.metmuseum.org/art/collection/search/212653), French, 19th century, The Metropolitan Museum of Art.
 - [Frankfort Rose, from *Les Roses*](https://www.metmuseum.org/art/collection/search/762055), Pierre Joseph Redouté, The Metropolitan Museum of Art.
 - [House of Worth dinner dress](https://www.metmuseum.org/art/collection/search/157881), [House of Worth evening dress](https://www.metmuseum.org/art/collection/search/84652), and [Chantilly fan leaf](https://www.metmuseum.org/art/collection/search/210096), The Metropolitan Museum of Art. Cropped and color-toned.
+- AI brand marks (DeepSeek, OpenAI, Claude, Qwen, Antigravity, Kimi, Gemini, Grok, Mistral, Meta, Perplexity, Ollama) via [Lobe Icons](https://github.com/lobehub/lobe-icons).
 - Static 88×31 web buttons via [a90.com/88x31](https://a90.com/88x31) and [Pres7o/88x31](https://github.com/Pres7o/88x31).
 
 </details>
