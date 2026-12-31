@@ -2,7 +2,7 @@
 
 ![iamk4t ? A rose print, pink AI logos tucked into pink sand by the sea, a House of Worth dress, and a Chantilly lace fan on pink stationery.](./assets/profile-art.jpg)
 
-![GitHub stats ? Joined 2021, 3 public repos, JavaScript & Rust, Latvia UTC+02.](./assets/stats-strip.png)
+![GitHub stats ? Joined 2021, 3 public repos, 0 stars, Latvia.](./assets/stats-card.png)
 
 ## projects
 
