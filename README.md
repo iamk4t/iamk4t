@@ -4,17 +4,6 @@
 
 ![iamk4t - Pink-tinted rose print and Chantilly lace cover.](./assets/panel-1-cover.jpg)
 
-## projects
-
-- **[OpenCode Token Tracker](https://github.com/iamk4t/opencode-token-tracker)** - Usage and cost tracking for OpenCode.
-- **[LocalMaxxer](https://github.com/iamk4t/LocalMaxxer)** - Fork with support for external model servers.
-
-![Tilted House of Worth dinner dress and Chantilly lace fan collage.](./assets/panel-3-collage.jpg)
-
-![GitHub stats - Joined 2021, 3 public repos, 0 stars, Latvia.](./assets/stats-card.png)
-
-![House of Worth evening dress framed by French Chantilly lace on pink stationery.](./assets/projects-plate.jpg)
-
 <p align="center"><img src="./assets/ribbon-rule.png" width="600" alt=""></p>
 
 <p align="center">
