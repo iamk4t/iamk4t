@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/ribbon-rule-top.png" width="600" alt=""></p>
+<p align="center"><img src="./assets/top-divider.png" width="600" alt=""></p>
 
 ![iamk4t — A rose print, pink AI logos tucked into pink sand by the sea, a House of Worth dress, and a Chantilly lace fan on pink stationery.](./assets/profile-art.jpg)
 
