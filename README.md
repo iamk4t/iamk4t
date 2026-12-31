@@ -1,6 +1,6 @@
 <p align="center"><img src="./assets/top-divider.png" width="600" alt=""></p>
 
-![iamk4t - Unified pink stationery profile with rose cover, thorny rose vines with pink rosebuds, AI logos in pink sand by the sea, House of Worth dresses, and Chantilly lace fan.](./assets/profile-page-v3.jpg)
+![iamk4t - Unified pink stationery profile with rose cover, thorny rose vines with pink rosebuds, AI logos in pink sand by the sea, House of Worth dresses, and Chantilly lace fan.](./assets/profile-page-v4.jpg)
 
 <p align="center"><img src="./assets/bottom-divider.png" width="600" alt=""></p>
 
