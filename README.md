@@ -22,14 +22,14 @@
 
 ![Pink sky and sea with AI logos tucked into pink sand.](./assets/panel-2-sea.jpg)
 
-![GitHub stats - Joined 2021, 3 public repos, 0 stars, Latvia.](./assets/stats-card.png)
-
-![Tilted House of Worth dinner dress and Chantilly lace fan collage.](./assets/panel-3-collage.jpg)
-
 ## projects
 
 - **[OpenCode Token Tracker](https://github.com/iamk4t/opencode-token-tracker)** - Usage and cost tracking for OpenCode.
 - **[LocalMaxxer](https://github.com/iamk4t/LocalMaxxer)** - Fork with support for external model servers.
+
+![Tilted House of Worth dinner dress and Chantilly lace fan collage.](./assets/panel-3-collage.jpg)
+
+![GitHub stats - Joined 2021, 3 public repos, 0 stars, Latvia.](./assets/stats-card.png)
 
 ![House of Worth evening dress framed by French Chantilly lace on pink stationery.](./assets/projects-plate.jpg)
 
