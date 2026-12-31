@@ -6,6 +6,9 @@
 
 <p align="center"><img src="./assets/ribbon-rule.png" width="600" alt=""></p>
 
+<details>
+<summary>Web buttons</summary>
+
 <p align="center">
   <a href="https://a90.com/88x31"><img src="./assets/buttons/claude.png" width="192" alt="You're absolutely right!"></a>&nbsp;&nbsp;
   <a href="https://github.com/iamk4t"><img src="./assets/buttons/coffee.png" width="192" alt="Coffee"></a>&nbsp;&nbsp;
@@ -17,6 +20,8 @@
   <a href="https://github.com/iamk4t"><img src="./assets/buttons/heart.png" width="192" alt="Heart"></a>&nbsp;&nbsp;
   <a href="https://a90.com/88x31"><img src="./assets/buttons/nametag.png" width="192" alt="Hello, my name is Claude. Sent from Hangzhou."></a>
 </p>
+
+</details>
 
 <details>
 <summary>Image credits</summary>
