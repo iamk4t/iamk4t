@@ -1,13 +1,6 @@
 <p align="center"><img src="./assets/top-divider.png" width="600" alt=""></p>
 
-
-![iamk4t - Pink-tinted rose print and Chantilly lace cover.](./assets/panel-1-cover.jpg)
-
-![Tilted House of Worth dinner dress and Chantilly lace fan collage.](./assets/panel-3-collage.jpg)
-
-![GitHub stats - Joined 2021, 3 public repos, 0 stars, Latvia.](./assets/stats-card.png)
-
-![House of Worth evening dress framed by French Chantilly lace on pink stationery.](./assets/projects-plate.jpg)
+![iamk4t - Unified pink stationery profile with rose cover, 4-block cards, House of Worth dresses, Chantilly lace, and pink Latvian flag stats.](./assets/profile-page.jpg)
 
 <p align="center"><img src="./assets/ribbon-rule.png" width="600" alt=""></p>
 
@@ -16,7 +9,7 @@
 
 <p align="center">
   <a href="https://a90.com/88x31"><img src="./assets/buttons/claude.png" width="192" alt="You're absolutely right!"></a>&nbsp;&nbsp;
-  <a href="https://github.com/iamk4t"><img src="./assets/buttons/coffee.png" width="192" alt="Coffee"></a>&nbsp;&nbsp;
+  <a href="https://github.com/iamk4t"><img src="./assets/buttons/maccafe.png" width="192" alt="Coffee"></a>&nbsp;&nbsp;
   <a href="https://a90.com/88x31"><img src="./assets/buttons/smile.png" width="192" alt="Smile! You're training data."></a>&nbsp;&nbsp;
   <a href="https://github.com/iamk4t"><img src="./assets/buttons/angelcat3.png" width="192" alt="Angel cat"></a>
   <br><br>
@@ -34,6 +27,6 @@
 - [Chantilly lace border](https://www.metmuseum.org/art/collection/search/227345) and [Chantilly lace fragment](https://www.metmuseum.org/art/collection/search/212653), French, 19th century, The Metropolitan Museum of Art.
 - [Frankfort Rose, from *Les Roses*](https://www.metmuseum.org/art/collection/search/762055), Pierre Joseph Redouté, The Metropolitan Museum of Art.
 - [House of Worth dinner dress](https://www.metmuseum.org/art/collection/search/157881), [House of Worth evening dress](https://www.metmuseum.org/art/collection/search/84652), and [Chantilly fan leaf](https://www.metmuseum.org/art/collection/search/210096), The Metropolitan Museum of Art. Cropped and color-toned.
-- Animated 88×31 web buttons via [a90.com/88x31](https://a90.com/88x31) and [Pres7o/88x31](https://github.com/Pres7o/88x31).
+- Static 88×31 web buttons via [a90.com/88x31](https://a90.com/88x31) and [Pres7o/88x31](https://github.com/Pres7o/88x31).
 
 </details>
