@@ -1,6 +1,5 @@
 <p align="center"><img src="./assets/top-divider.png" width="600" alt=""></p>
 
-<p align="center"><img src="./assets/header-line.png" width="600" alt="ai · pink · lace · small tools"></p>
 
 ![iamk4t - Pink-tinted rose print and Chantilly lace cover.](./assets/panel-1-cover.jpg)
 
